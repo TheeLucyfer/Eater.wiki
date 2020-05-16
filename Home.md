@@ -57,9 +57,8 @@ THEN I am presented with the last searched keyword, phrase, or calorie count
 * We can use the Geolocation and Open Weather APIs to get the users latitude and longitude, then temperature. Then create two string arrays (i.e. coolCold and warmHot) each with all foods/ingredients that serve to keep the eater either warm and comforted or cool and relaxed.
 
 1) Make the frontend UI. (M)
-2) Build the functions triggered when buttons are clicked. (K)
-3) API connection (Make functions and retrieve the data we need given certain inputs). (K)
-4) Given the data we retrieve, show the data on the webpage. (L)
+2) Build the functions to search recipe for a given calories. (K)
+3) Build the functions to search recipe for given ingredients. (L)
 
 
 
